@@ -1,224 +1,85 @@
 <!DOCTYPE html>
 <html lang="en">
   <head>
-    <meta charset="UTF-8" />
-    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
-    <meta http-equiv="X-UA-Compatible" content="ie=edge" />
-    <link rel="stylesheet" href="./sprint-3/styles/main.css" />
-    <title>Bandsite</title>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <meta name="theme-color" content="#0b0a0c" />
+    <meta name="description" content="A fan page about Gaspard Augé and Xavier de Rosnay of Justice" />
+    <title>BandSite | Gaspard Augé & Xavier de Rosnay</title>
+    <link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 32 32'%3E%3Crect width='32' height='32' fill='%23e8203f'/%3E%3Cpath d='M9 7h9q6 0 6 5 0 3-3 4 4 1 4 5 0 5-7 5H9z' fill='%23fff'/%3E%3C/svg%3E" />
+    <link rel="stylesheet" href="style.css" />
   </head>
   <body>
-    <nav class="header">
-      <a href="./index.html" class="bandsite-home"
-        ><img
-          class="header__logo"
-          src="./sprint-3/assets/Logo/Logo-bandsite.svg"
-          alt="bandsite logo"
-      /></a>
-      <ul class="header__menu">
-        <li class="header__menu-item" id="item-active">
-          <a class="header__menu-link" href="./index.html">Biography</a>
-        </li>
-        <li class="header__menu-item">
-          <a
-            class="header__menu-link"
-            id="smaller-link"
-            href="./sprint-3/pages/shows.html"
-            >Shows</a
-          >
-        </li>
-      </ul>
-    </nav>
-    <section class="hero">
-      <img
-        class="hero__image"
-        src="./sprint-3/assets/Images/hero.jpg"
-        alt="Band set ready to be played"
-      />
-      <h1 class="hero__heading">
-        Gaspard Auge & <br />
-        Xavier de Ronsay
-      </h1>
-    </section>
-
-    <!-- beginning of the about section -->
-
-    <h1 class="about__heading-one">About the musicians</h1>
-    <section class="about">
-      <img
-        class="about__image"
-        src="./sprint-3/assets/Images/about.jpg"
-        alt="musician playing music"
-      />
-      <h2 class="about__heading-two">
-        “We are more comfortable with not fighting what comes naturally. Before
-        we might have thought, ‘We need to be smarter than this’”
-      </h2>
-      <h2 class="about__heading-three">- Xavier de Ronsay</h2>
-      <h2 class="about__heading-four">Xavier de Ronsay & Gaspard Augé</h2>
-      <div class="paragraph-split">
-        <h4 class="paragraph-text">
-          Xavier De Ronsay and Gaspard Augé had a few mutual friends, who
-          happened to run a record label, seeking tracks for a compilation. With
-          an immediate connection, the pair decided to try their hand at making
-          a song. That’s when they created their breakout single, We Are Your
-          Friends – a feel-good, funk-filled, instant anthem that lost the remix
-          contest, but won the attention of Pedro Winter, director of the newly
-          founded Ed Banger Records, who boasted Daft Punk as former clients.
-          One week later, they were in his office, signing a record deal.
-        </h4>
-        <h4 class="paragraph-text" id="bottom-push">
-          Xavier De Ronsay and Gaspard Augé had a few mutual friends, who
-          happened to run a record label, seeking tracks for a compilation. With
-          an immediate connection, the pair decided to try their hand at making
-          a song. That’s when they created their breakout single, We Are Your
-          Friends – a feel-good, funk-filled, instant anthem that lost the remix
-          contest, but won the attention of Pedro Winter, director of the newly
-          founded Ed Banger Records, who boasted Daft Punk as former clients.
-          One week later, they were in his office, signing a record deal.
-        </h4>
-      </div>
-    </section>
-
-    <!-- beginning of gallery -->
-
-    <h1 class="gallery__heading">Photo Gallery</h1>
-    <section class="gallery">
-      <img
-        class="gallery__photo-image"
-        src="./sprint-3/assets/Images/Photo-gallery-1.jpg"
-        alt="People at a rave"
-      />
-      <img
-        class="gallery__photo-image"
-        src="./sprint-3/assets/Images/Photo-gallery-2.jpg"
-        alt="A girl dancing to in a crowd"
-      />
-      <img
-        class="gallery__photo-image"
-        src="./sprint-3/assets/Images/Photo-gallery-3.jpg"
-        alt="People dancing with their hands up"
-      />
-      <img
-        class="gallery__photo-image"
-        src="./sprint-3/assets/Images/Photo-gallery-4.jpg"
-        alt="A girl at a concert"
-      />
-      <img
-        class="gallery__photo-image"
-        src="./sprint-3/assets/Images/Photo-gallery-5.jpg"
-        alt="Confetti at a festival"
-      />
-      <img
-        class="gallery__photo-image"
-        src="./sprint-3/assets/Images/Photo-gallery-6.jpg"
-        alt="A singer onstage"
-      />
-      <img
-        class="gallery__photo-image"
-        src="./sprint-3/assets/Images/Photo-gallery-7.jpg"
-        alt="A music concert"
-      />
-      <img
-        class="gallery__photo-image"
-        src="./sprint-3/assets/Images/Photo-gallery-8.jpg"
-        alt="DJ set with DJ's hand "
-      />
-      <img
-        class="gallery__photo-image"
-        src="./sprint-3/assets/Images/Photo-gallery-9.jpg"
-        alt="People dancing at a concert"
-      />
-    </section>
-    <!-- beginning of comments-->
-    <h1 class="comments__heading">join the Conversation</h1>
-    <form id="comments__section">
-      <div class="comments__section-text">
-        <img
-          src="./sprint-3/assets/Images/avatar.jpg"
-          class="new-comments-avatar"
-          id="hard-avatar"
-          alt="pug avatar"
-        />
-        <label>Name</label
-        ><input type="text" name="name" placeholder="  Name" />
-      </div>
-      <div class="comments__section-text">
-        <label> Comment</label>
-        <textarea
-          rows="3"
-          cols="40"
-          type="textarea"
-          name="comment"
-          placeholder="   Add a new comment"
-        ></textarea>
-      </div>
-      <button type="submit" id="button__submit">COMMENT</button>
-      <div id="comments"></div>
-    </form>
-    <!-- beginning of footer -->
-
-    <footer class="footer">
-      <nav class="footer__nav">
-        <h1 class="footer__heading">Get In Touch</h1>
-        <a class="icon-link"
-          ><img
-            src="./sprint-3/assets/Icons/SVG/Icon-instagram.svg"
-            alt="Instagram icon"
-        /></a>
-        <a class="icon-link" id="middle-icon"
-          ><img
-            src="./sprint-3/assets/Icons/SVG/Icon-facebook.svg"
-            alt="Facebook icon"
-        /></a>
-        <a class="icon-link"
-          ><img
-            src="./sprint-3/assets/Icons/SVG/Icon-twitter.svg"
-            alt="Twitter icon"
-        /></a>
-        <img
-          class="bandsite-logo"
-          src="./sprint-3/assets/Logo/Logo-bandsite.svg"
-          alt="Bandsite logo"
-        />
+    <header>
+      <a class="logo" href="index.html">BandSite</a>
+      <nav>
+        <a href="index.html" aria-current="page">Biography</a>
+        <a href="shows.html">Shows</a>
       </nav>
-      <div class="footer__contact-emails">
-        <div class="footer__contacts">
-          <h4 class="footer__contact-heading">
-            Richard Rovner <br />The Bees Knees Management
-          </h4>
-          <h4 class="footer__contact-paragraph">
-            60 King Street West<br />
-            Toronto, Ontario M5V 1L7<br />
-            <br />info@thebeesknees.com
-          </h4>
+    </header>
+    <main>
+      <section class="hero">
+        <img src="images/hero.webp" alt="" width="2000" height="1333" />
+        <h1>Gaspard Augé &amp; Xavier de Rosnay</h1>
+      </section>
+      <section class="about">
+        <img src="images/about.webp" alt="A keyboard player on stage in purple light" width="1300" height="867" />
+        <div>
+          <h2>About the musicians</h2>
+          <p>
+            Xavier de Rosnay and Gaspard Augé had a few mutual friends, who
+            happened to run a record label, seeking tracks for a compilation.
+            With an immediate connection, the pair decided to try their hand at
+            making a song.
+          </p>
+          <p>
+            That's when they created their breakout single, We Are Your Friends:
+            a feel-good, funk-filled, instant anthem that lost the remix
+            contest, but won the attention of Pedro Winter, director of the
+            newly founded Ed Banger Records, who boasted Daft Punk as former
+            clients. One week later, they were in his office, signing a record
+            deal.
+          </p>
         </div>
-        <div class="footer__contacts">
-          <h4 class="footer__contact-heading">
-            Marsha Vlasic <br />Artist Group International
-          </h4>
-          <h5 class="footer__contact-paragraph">
-            booking agent for<br />US/ South America/ Japan<br />
-            <br />marsha.vlasic@artistgrp.com
-          </h5>
+      </section>
+      <section>
+        <h2>Photo gallery</h2>
+        <div class="gallery">
+          <img src="images/gallery_1.webp" alt="Hands in the air under pink stage lights" width="1032" height="579" loading="lazy" />
+          <img src="images/gallery_2.webp" alt="A woman dancing in a crowd" width="1032" height="579" loading="lazy" />
+          <img src="images/gallery_3.webp" alt="Raised hands against red light" width="1032" height="579" loading="lazy" />
+          <img src="images/gallery_4.webp" alt="A woman watching a stage from the crowd" width="1032" height="579" loading="lazy" />
+          <img src="images/gallery_5.webp" alt="Confetti and fireworks over a festival" width="1032" height="579" loading="lazy" />
+          <img src="images/gallery_6.webp" alt="A singer reaching up on stage" width="1032" height="579" loading="lazy" />
+          <img src="images/gallery_7.webp" alt="A huge crowd under coloured lasers" width="1032" height="579" loading="lazy" />
+          <img src="images/gallery_8.webp" alt="A DJ's hand over a mixer" width="1032" height="579" loading="lazy" />
+          <img src="images/gallery_9.webp" alt="A crowd under falling confetti" width="1032" height="579" loading="lazy" />
         </div>
-        <div class="footer__contacts">
-          <h4 class="footer__contact-heading">
-            Russel Wartby <br />William Morrir Entertainment
-          </h4>
-          <h5 class="footer__contact-paragraph">
-            Booking Agent for<br />
-            UK/ EU/ AU<br />
-            <br />RLW@wmeentertainment.com
-          </h5>
-        </div>
-      </div>
-      <h5 class="footer__copyright-text">
-        Copyright The Bees Knees © 2018 All Rights Reserved
-      </h5>
+      </section>
+      <section class="conversation">
+        <h2>Join the conversation</h2>
+        <form id="comment-form">
+          <label>
+            Name
+            <input name="name" autocomplete="name" required maxlength="60" />
+          </label>
+          <label>
+            Comment
+            <textarea name="comment" rows="3" required maxlength="500"></textarea>
+          </label>
+          <button>Comment</button>
+          <p class="note">Comments are saved on this device only.</p>
+        </form>
+        <ul id="comments"></ul>
+      </section>
+    </main>
+    <footer>
+      <p>
+        A fan page about Justice, made as a student project. It isn't run by or
+        connected to the band.
+      </p>
+      <p>Made by <a href="https://github.com/CodeeCodes">Codee Palmer</a></p>
     </footer>
-    <!--  pulling in script tags at bottom of page -->
-    <script src="https://unpkg.com/axios/dist/axios.min.js"></script>
-    <script src=".//sprint-3/scripts/commentsFormTwo.js"></script>
+    <script type="module" src="scripts/comments.js"></script>
   </body>
 </html>
